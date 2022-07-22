@@ -5,6 +5,7 @@ When covid hit, the delivery men would leave packages outside my house, which wo
 As soon as I completed my model, I put it into implementation. Keeping it outside my house with the sign 'Put the package here!'. 
 
 Resources:
+
 [Youtube Guide to my project](https://youtu.be/CCujU1p-c3g)
 
 [Servo Motor Repository](https://github.com/arduino-libraries/Servo)
